@@ -1,0 +1,73 @@
+# Qt generated files
+*.exe
+*.ilk
+*.pdb
+*.obj
+*.o
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+moc_*.cpp
+moc_*.h
+ui_*.h
+qrc_*.cpp
+*.moc
+*.stash
+Makefile
+Makefile.*
+*.user
+*.user.*
+*.pro.user
+*.pro.user.*
+
+# Build directories
+build/
+build-*/
+*-build-*/
+debug/
+release/
+*.exe
+*.app
+
+# Qt Creator
+*.autosave
+*.qm
+*.debug
+*.gcno
+*.gcda
+
+# Compiled Object files
+*.slo
+*.lo
+*.obj
+*.o
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Libraries
+*.lib
+*.a
+*.la
+*.lo
+*.dll
+*.so
+*.so.*
+*.dylib
+
+# Executables
+*.exe
+*.out
+*.app
+*.ipa
+*.apk
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~

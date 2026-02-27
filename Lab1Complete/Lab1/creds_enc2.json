@@ -1,0 +1,16 @@
+{
+    "creds":[
+        {
+            "url":"https://site1.com",
+            "secret" : "991f39ece9b215209dfe1dab4a0c2a80f99dc1fcfb1d147ee3554d472b3265a9aaa00e9ba26b527dcfe1f395ff823dad"
+        },
+        {
+            "url":"https://site2.com",
+            "secret" : "f14afb09afa8d7e335d516dc6d11744e6848f716fe8f4ac0f20144d0808f440d9d8ccff9cdb8ab55f6b4db5ea50380be"
+        },
+        {
+            "url":"https://site3.com",
+            "secret" : "1fecb1642ee0742ee4ad77e52d5f57eb104330d15e7b8d7297f2f7f07295a2e13e1db4d5dd1a59370e00e4b57f9beb69"
+        }
+    ]
+}
