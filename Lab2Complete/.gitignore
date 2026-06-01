@@ -1,0 +1,212 @@
+# Visual Studio / WDK временные и сгенерированные файлы
+*.ilk
+*.pdb
+*.obj
+*.exp
+*.lib
+*.log
+*.tlog
+*.idb
+*.ipdb
+*.iobj
+*.ipch
+*.pch
+*.ncb
+*.suo
+*.user
+*.userosscache
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+*.cachefile
+*.cache
+
+# Исполняемые файлы
+*.exe
+*.sys
+*.dll
+*.dll.recipe
+*.drv
+*.efi
+*.com
+*.scr
+
+# Статические и динамические библиотеки
+*.a
+*.lib
+*.so
+*.dylib
+*.dylib.dSYM
+
+# Временно создаваемые при сборке файлы
+Makefile
+*.stash
+*.ninja
+*.ninja_deps
+*.ninja_log
+
+# Файлы, генерируемые moc (не применяется к C, но на всякий случай)
+moc_*.cpp
+moc_*.h
+ui_*.h
+qrc_*.cpp
+*.moc
+
+# Qt Creator / другие IDE
+*.creator*
+*.files
+*.includes
+*.config
+*.autosave
+*.cflags
+*.cxxflags
+*.abiversion
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CMakeUserPresets.json
+CTestTestfile.cmake
+*.cmake
+!CMakeLists.txt
+!*.cmake.in
+!preset.cmake
+
+# Файлы отладки и логов
+*.log
+*.trace
+*.trc
+*.etl
+*.etl.out
+*.hdmp
+*.mdmp
+*.core
+*.dmp
+*.dump
+
+# Бинарные файлы ресурсов
+*.res
+*.resx
+*.resources
+*.rc
+*.rcc
+
+# Сгенерированные файлы документации
+*.doc
+*.docx
+*.chm
+*.pdf
+*.dox
+*.doxygen
+
+# Архивы и установочные файлы
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+*.bz2
+*.xz
+*.msi
+*.msm
+*.cab
+*.deb
+*.rpm
+
+# Файлы производительности и покрытия
+*.gcno
+*.gcda
+*.gcov
+*.prof
+*.coverage
+
+# Общие временные файлы
+*~
+*.swp
+*.swo
+*.bak
+*.backup
+*.tmp
+*.temp
+*.orig
+*.rej
+
+# Системные файлы
+Thumbs.db
+Desktop.ini
+.DS_Store
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+*.dstore
+*.AppleDouble
+
+# Каталоги сборки (распространённые имена)
+build/
+build-*/
+Build/
+BUILD/
+Release/
+Debug/
+x64/
+x86/
+Win32/
+ARM/
+ARM64/
+out/
+output/
+bin/
+Bin/
+obj/
+Obj/
+temp/
+Temp/
+*.build/
+*.compile/
+
+# Каталог установки драйвера (локальный)
+driver_install/
+*.sys.local
+
+# Файлы, специфичные для WDK
+*.wm.xml
+*.wm.xsl
+*.wm.res
+*.vsixmanifest
+*.wprp
+*.wpr
+*.etl
+*.pdb.recipe
+
+# Файлы тестов
+TestResults/
+*.trx
+*.testlog
+
+# Специфичные для минифильтр-драйвера
+*.flt
+*.fltmgr
+*.instance
+
+# Файлы конфигурации с локальными путями (если содержат абсолютные пути)
+local.properties
+*.user.props
+*.user.preferences
+*.opensdf
+*.userprefs
+*.nuget.props
+*.nuget.targets
+packages/
+
+# Прочие автоматически генерируемые файлы
+*_i.c
+*_p.c
+*_h.h
+*_i.h
+*_p.h
+*.mrg
+*.def
+*.map
+*.spec
