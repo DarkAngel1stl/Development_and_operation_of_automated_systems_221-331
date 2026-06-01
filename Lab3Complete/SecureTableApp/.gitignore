@@ -1,0 +1,149 @@
+# Файлы отладки
+*.ilk
+*.pdb
+*.obj
+*.exp
+*.log
+*.tlog
+*.idb
+*.ipdb
+*.iobj
+*.ipch
+*.lastbuildstate
+*.unsuccessfulbuild
+*.recipe
+*.sdf
+*.opensdf
+
+# Исполняемые модули и библиотеки
+*.exe
+*.dll
+*.so
+*.dylib
+*.apk
+*.lib
+*.a
+
+# Автоматически генерируемые edge-файлы (edger8r)
+# _t.* — trusted (для анклава)
+# _u.* — untrusted (для клиентского приложения)
+*_t.h
+*_t.c
+*_u.h
+*_u.c
+
+# Ключи и сертификаты (если не должны быть в репозитории)
+# *.pem
+# *.pfx
+# EnclavePrivateKey.pem
+
+# Файлы подписи анклава
+*.sig
+*.token
+Enclave.config.xml
+
+
+# MOC файлы
+moc_*.cpp
+moc_*.h
+moc_predefs.h
+
+# UI файлы
+ui_*.h
+ui_*.cpp
+
+# QRC файлы
+qrc_*.cpp
+
+# Makefile (генерируется qmake/cmake)
+Makefile
+Makefile.Debug
+Makefile.Release
+*.pro.user
+*.pro.user.*
+
+# Ресурсы Qt
+*.qrc.depends
+
+
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+CMakeUserPresets.json
+
+
+# Файлы кэша и состояния
+*.cache
+*.stash
+*.stackdump
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Временные файлы редакторов
+*~
+*.swp
+*.swo
+*.*~
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Папки сборки
+[Bb]uild/
+[Dd]ebug/
+[Rr]elease/
+x64/
+Win32/
+[Dd]ist/
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+.vs/
+.vscode/
+
+# Папки пакетов (если не храните NuGet в репозитории)
+packages/
+NuGet.config
+
+# Логи
+*.log
+*.err
+*.dat
+
+# Сохраняем файлы проектов
+!*.vcxproj
+!*.vcxproj.filters
+!*.vcxproj.user
+!*.sln
+
+# Сохраняем EDL файлы (описание анклава)
+!*.edl
+
+# Сохраняем исходный код
+!*.cpp
+!*.h
+!*.hpp
+!*.c
+!*.cxx
+
+# Сохраняем конфигурационные файлы
+!*.xml
+!*.json
+!*.config
+!*.ini
+
+# Сохраняем скрипты сборки
+!*.bat
+!*.sh
+!*.ps1
+!CMakeLists.txt
+
+# Сохраняем файлы ресурсов
+!*.rc
+!*.res
+!*.ico
+!*.bmp
+!*.png

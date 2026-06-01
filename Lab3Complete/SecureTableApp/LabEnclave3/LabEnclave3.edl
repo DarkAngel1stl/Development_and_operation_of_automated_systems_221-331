@@ -1,0 +1,14 @@
+enclave {
+    from "sgx_tstdc.edl" import *;
+    
+    trusted {
+        public sgx_status_t get_record(
+            int index, 
+            [out, size=out_data_len] char* out_data, 
+            size_t out_data_len
+        );
+    };
+    
+    untrusted {
+    };
+};
